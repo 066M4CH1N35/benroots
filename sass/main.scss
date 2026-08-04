@@ -1,0 +1,102 @@
+@import "compass";
+
+// Fonts
+
+@font-face {
+    font-family:'UniversLTStd-UltraCn';
+    src: url('../fonts/UniversLTStd-UltraCn_gdi.eot');
+    src: url('../fonts/UniversLTStd-UltraCn_gdi.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/UniversLTStd-UltraCn_gdi.woff') format('woff'),
+        url('../fonts/UniversLTStd-UltraCn_gdi.ttf') format('truetype'),
+        url('../fonts/UniversLTStd-UltraCn_gdi.svg#UniversLTStd-UltraCn') format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-stretch: ultra-condensed;
+    unicode-range: U+0020-20AC;
+}
+
+// css3 animations (easeOutExpo)
+
+.container {
+    @include transition(all 600ms cubic-bezier(.20, 1, .22, 1));
+}
+
+// basic config
+
+a,
+input,
+select,
+textarea,
+button {
+    &:hover,
+    &:active,
+    &:focus {
+        outline: 0 none;
+    }
+}
+
+*,
+*:before,
+*:after {
+    @include box-sizing(border-box);
+}
+
+.wrapper {
+    float: left;
+    width: 100%;
+    text-align: center;
+}
+
+header,
+.main,
+footer {
+    float: left;
+    width: 100%;
+}
+
+.container {
+    margin: 0 auto;
+    text-align: left;
+    clear: both;
+}
+
+// custom colors
+
+$white: white;
+$black: black;
+
+// custom
+
+::-moz-selection {
+    background: $black;
+    color: $white;
+}
+
+::selection {
+    background: $black;
+    color: $white;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background:url("../img/bg.jpg") center center no-repeat;
+    background-size:cover;
+    font-family:'UniversLTStd-UltraCn', Sans-serif;
+    background-color: $white;
+    line-height: 1;
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+}
+
+.clearfix {
+    clear: both;
+}
+
+@import "main-wrapper";
+@import "footer";
+@import "main-responsive.scss";

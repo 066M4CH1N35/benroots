@@ -1,0 +1,32 @@
+footer {
+    position: absolute;
+    bottom: 20px;
+    letter-spacing: 0.1em;
+
+    .mobile {
+        display: none;
+    }
+
+    .logos {
+        margin-left: 8%;
+        margin-bottom: 15px;
+    }
+
+    p.disclaimer {
+        font-size: 16px;
+        max-width: 745px;
+        background: #FFF;
+        max-width: 890px;
+        padding-right: 10px;
+        padding-left: 8%;
+        margin: 0;
+
+        a {
+            text-decoration: none;
+            color: #000;
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+}
